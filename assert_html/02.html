@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Industrial Dystopian Warframe Sprite Sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&amp;family=Stardos+Stencil:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'industrial': ['"Big Shoulders Display"', 'sans-serif'],
+                        'stencil': ['"Stardos Stencil"', 'serif'],
+                    },
+                    colors: {
+                        'dystopian-steel': '#2d3436',
+                        'dystopian-bronze': '#8a6d3b',
+                        'dystopian-green': '#1b261b',
+                        'emergency-amber': '#ff9f0a',
+                        'blood-red': '#8b0000',
+                        'iron-gray': '#121212',
+                    },
+                    boxShadow: {
+                        'amber-glow': '0 0 10px rgba(255, 159, 10, 0.4), 0 0 20px rgba(255, 159, 10, 0.1)',
+                        'red-glow': '0 0 15px rgba(139, 0, 0, 0.6)',
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">@layer base {
+    body {
+        @apply bg-iron-gray text-slate-300 font-industrial selection: bg-emergency-amber selection: text-black;
+        }
+    }
+.glass-card {
+    background: linear-gradient(135deg, #1e2124 0%, #111 100%);
+    border: 2px solid #3d4449;
+    position: relative;
+    overflow: hidden;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8)
+    }
+.glow-border {
+    border-color: #4a555c;
+    box-shadow: 0 0 0 1px rgba(138, 109, 59, 0.2)
+    }
+.plasma-glow-amber {
+    filter: drop-shadow(0 0 5px #ff9f0a)
+    }
+.plasma-glow-red {
+    filter: drop-shadow(0 0 8px #8b0000)
+    }
+.bg-grid {
+    background-image: linear-gradient(to right, #1a1c1e 1px, transparent 1px), linear-gradient(to bottom, #1a1c1e 1px, transparent 1px);
+    background-size: 30px 30px;
+    background-color: #0b0c0d
+    }
+.wear-effect {
+    position: absolute;
+    inset: 0;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAg_qRwOFM745GFDl2ZyIKb3S9Btn7cVrVbnsemNR-7XhMoWnsIbKCd4hjapmYq9d0GN0FvmCebUSjicXCJMqq8y4I3k0htU_yqQjiNmKNxgQOhM4BPQoeydiwO948pwn2wM-rHjOWg2QdP8uQ6Pv-oFre7F7iL6yoCarHDlJEiu4oAuZpEob6eiXgYMObugfWjxgvOjwjzVB60rq8sbhXMTC4HZMHp-rRiq5fPNh7fxkIF6g7BDsn0eYS5mzHZk3JCfWEz-yxHhg);
+    opacity: 0.15;
+    pointer-events: none
+    }
+.stencil-text {
+    font-family: "Stardos Stencil", serif
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-grid min-h-screen p-4 md:p-8">
+<main class="max-w-6xl mx-auto" data-purpose="sprite-sheet-container">
+<header class="mb-10 text-center border-b-2 border-dystopian-bronze/30 pb-6">
+<h1 class="text-4xl md:text-6xl font-black tracking-tighter text-emergency-amber uppercase mb-2 stencil-text">
+            Cyber-Data Sprite Sheet
+        </h1>
+<p class="text-dystopian-bronze text-sm md:text-base uppercase tracking-[0.3em] font-bold">
+            Project: Neon-Deck v1.0 // Industrial-Warfare Unit Assets
+        </p>
+</header>
+<section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 justify-items-center" data-purpose="assets-grid" id="sprite-grid">
+<article class="glass-card glow-border rounded-none w-48 h-72 flex flex-col items-center justify-center p-4 border-l-4 border-l-emergency-amber" data-purpose="ace-spades">
+<div class="wear-effect"></div>
+<div class="absolute top-2 left-2 text-emergency-amber font-black text-2xl stencil-text">A ♠</div>
+<div class="w-24 h-24 flex items-center justify-center">
+<svg class="w-20 h-20 plasma-glow-amber fill-emergency-amber" viewBox="0 0 24 24">
+<path d="M12 2C10.5 5.5 6 9.5 6 13.5C6 16 8 18 10.5 18C11 18 11.5 17.9 12 17.7C12.5 17.9 13 18 13.5 18C16 18 18 16 18 13.5C18 9.5 13.5 5.5 12 2Z"></path>
+<path d="M12 17L10 21H14L12 17Z"></path>
+</svg>
+</div>
+<div class="absolute bottom-2 right-2 text-emergency-amber font-black text-2xl rotate-180 stencil-text">A ♠</div>
+</article>
+<article class="glass-card glow-border rounded-none w-48 h-72 flex flex-col items-center justify-center p-4 border-r-4 border-r-blood-red" data-purpose="ten-hearts">
+<div class="wear-effect"></div>
+<div class="absolute top-2 left-2 text-blood-red font-black text-2xl stencil-text">10 ♥</div>
+<div class="grid grid-cols-2 gap-2 w-full h-full p-8 py-10">
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="col-span-2 flex justify-center py-1"><svg class="w-8 h-8 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 plasma-glow-red fill-blood-red" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+</div>
+<div class="absolute bottom-2 right-2 text-blood-red font-black text-2xl rotate-180 stencil-text">10 ♥</div>
+</article>
+<article class="glass-card glow-border rounded-none w-48 h-72 relative group" data-purpose="jack-clubs">
+<div class="wear-effect"></div>
+<div class="absolute top-2 left-2 text-dystopian-bronze font-black text-2xl z-10 stencil-text">J ♣</div>
+<div class="w-full h-full p-2">
+<div class="w-full h-full bg-dystopian-green rounded-none overflow-hidden border border-dystopian-bronze/40 flex items-center justify-center relative">
+<img alt="Industrial War Machine - Jack" class="object-cover w-full h-full grayscale contrast-125 brightness-50 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZRRYTze_PtuLaBxcWta1mFn-qqkoxj2DCQoZ4g5pD2-qHQAJdgvfUkk6VtqlMN95uaZu0oNziWD6GWkh6bnRpnXa3Ivq77CydHVC5dORlfGF7qGn_V9hdYBL917f7VD0_7isQDArLmFb93t5Jlmmw8SCm1vf6-gZjTdf7c2P0UCFEnSvwXzJxnnYrSU697Y5zWikbUZMvfJn9TfFlySAODoKaHYhiIO2OQLPM--dtTXWbPBp1rk8qj-IARiem1JuojusxNp6_tQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-dystopian-bronze/10"></div>
+<div class="absolute bottom-4 left-0 w-full text-center">
+<svg class="w-8 h-8 mx-auto plasma-glow-amber fill-emergency-amber/60" viewBox="0 0 24 24">
+<path d="M12 2a4 4 0 0 1 4 4 4 4 0 0 1-2 3.46V10a4 4 0 0 1 4 4 4 4 0 0 1-2 3.46V22h-8v-4.54a4 4 0 0 1-2-3.46 4 4 0 0 1 4-4v-.54a4 4 0 0 1-2-3.46 4 4 0 0 1 4-4z"></path>
+</svg>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 text-dystopian-bronze font-black text-2xl rotate-180 z-10 stencil-text">J ♣</div>
+</article>
+<article class="glass-card glow-border rounded-none w-48 h-72 relative" data-purpose="king-diamonds">
+<div class="wear-effect"></div>
+<div class="absolute top-2 left-2 text-blood-red font-black text-2xl z-10 stencil-text">K ♦</div>
+<div class="w-full h-full p-2">
+<div class="w-full h-full bg-dystopian-steel rounded-none overflow-hidden border border-blood-red/40 flex items-center justify-center relative">
+<img alt="Brutalist Mecha - King" class="object-cover w-full h-full grayscale sepia brightness-50 contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRzjIj23DAJpCzdFpr33_PfbXEkDcRhT81H8FDR7sUt1xk3DdkZuzlu9JigOt6iemES07eeGBosPxAU-fvDl1Lyy_jZP3t4dWXzzLSaSE0wL8joj_MjrSKm4gzXqdk1MxX1QWF3wM4aq4yOT_n3XKEDjMpAaw4SqT1StR-95DF3WXG94gExoiwG73bYKpl-dFtEVoMyMHLasfciAXIdal7qCTjhoA7gRwxlWVY4as9HdnbE-emG7XaeNGIgeQrTGMkDL9dviMkDw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-blood-red/10"></div>
+<div class="absolute bottom-4 left-0 w-full text-center">
+<svg class="w-8 h-8 mx-auto plasma-glow-red fill-blood-red" viewBox="0 0 24 24">
+<path d="M12 2L20 12L12 22L4 12L12 2Z"></path>
+</svg>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 text-blood-red font-black text-2xl rotate-180 z-10 stencil-text">K ♦</div>
+</article>
+<article class="glass-card glow-border rounded-none w-48 h-72 relative" data-purpose="big-joker">
+<div class="wear-effect"></div>
+<div class="absolute top-2 left-2 text-slate-500 font-black text-xs z-10 tracking-[0.4em] uppercase [writing-mode:vertical-lr] stencil-text">Joker</div>
+<div class="w-full h-full p-2">
+<div class="w-full h-full bg-black rounded-none overflow-hidden border border-emergency-amber/20 flex items-center justify-center relative">
+<img alt="Hardened Survivor - Joker" class="object-cover w-full h-full opacity-60 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDctdkklh48JP057Dmj5I4gE6343s57HslnOmEnKXSZW0oLlItiTigOQpGYJRosrz7CTiXZoK1TTnj5dxBuScYn8OU8GvvOp0I3vg_BpaehiHjhzudfk3ibFhpV2hqUOcjrXrbUkr1FGZrPp9JpAILHZAG2WzEbsh5Ns0fuKezJBUJ9nHHrpCNPzdqj_UxH_SgWJeY8SsJeY7g0gxEoNEmjWlfefvIdkpOvHupSGGfz7OyJsYcKS5eXPG6Dqp_Zj62reF365TOQBQ"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-blood-red/30 via-transparent to-emergency-amber/30"></div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 text-slate-500 font-black text-xs z-10 tracking-[0.4em] uppercase rotate-180 [writing-mode:vertical-lr] stencil-text">Joker</div>
+</article>
+<article class="glass-card glow-border rounded-none w-48 h-72 flex items-center justify-center relative bg-dystopian-steel" data-purpose="card-back">
+<div class="wear-effect"></div>
+<div class="absolute inset-2 border border-dystopian-bronze/20">
+<div class="absolute inset-0 flex items-center justify-center opacity-20">
+<svg class="w-32 h-32 text-dystopian-bronze stroke-current fill-none stroke-[1]" viewBox="0 0 100 100">
+<rect height="80" width="80" x="10" y="10"></rect>
+<circle cx="50" cy="50" r="35"></circle>
+<path d="M0 0 L100 100 M100 0 L0 100"></path>
+<path d="M50 0 V100 M0 50 H100"></path>
+</svg>
+</div>
+</div>
+<div class="z-10 bg-black/80 p-5 rounded-none border-2 border-dystopian-bronze shadow-[0_0_20px_rgba(138,109,59,0.3)]">
+<svg class="w-16 h-16 text-dystopian-bronze fill-current" viewBox="0 0 24 24">
+<path d="M12,2L4.5,20.29L5.21,21L12,18L18.79,21L19.5,20.29L12,2Z"></path>
+<path d="M12,4L17,17L12,15L7,17L12,4Z" opacity="0.3"></path>
+</svg>
+</div>
+<div class="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-emergency-amber"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-emergency-amber"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-emergency-amber"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-emergency-amber"></div>
+</article>
+</section>
+<footer class="mt-12 pt-6 border-t-2 border-dystopian-bronze/20 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-black text-slate-500 tracking-[0.2em] uppercase stencil-text">
+<div>Registry Class: Heavy Armament / Tactical Deck</div>
+<div class="flex gap-6">
+<span class="text-emergency-amber">Amber.Sys: Nominal</span>
+<span class="text-dystopian-bronze">Steel.Res: Fortified</span>
+<span class="text-blood-red">Red.Aler: Critical</span>
+</div>
+<div>© 2124 Industrial-Waste Div. IV</div>
+</footer>
+</main>
+
+</body></html>

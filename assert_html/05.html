@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101e22",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #101e22;
+            /* Simple circuit pattern simulation using CSS gradients */
+            background-image: 
+                radial-gradient(circle at 2px 2px, rgba(13, 185, 242, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .cyber-panel {
+            background: rgba(16, 30, 34, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(13, 185, 242, 0.2);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+        .glitch-btn {
+            position: relative;
+            text-shadow: 2px 0 #ff00ea, -2px 0 #00ffff;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation -->
+<header class="flex items-center bg-background-dark/90 border-b border-primary/20 p-4 sticky top-0 z-50">
+<div class="flex size-10 shrink-0 items-center justify-center text-primary cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight flex-1 ml-2 uppercase italic">Cyber Doudizhu</h2>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[10px] text-primary font-bold uppercase tracking-widest leading-none">Status</span>
+<span class="text-xs text-green-400 font-medium">Online</span>
+</div>
+<button class="flex items-center justify-center p-2 text-primary border border-primary/20 rounded-lg bg-primary/5">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<main class="max-w-4xl mx-auto p-4 md:p-6 space-y-6">
+<!-- Top Section: Large Avatar & Stats -->
+<section class="cyber-panel p-6 rounded-xl flex flex-col md:flex-row gap-8 items-start relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary shadow-[0_0_10px_#0db9f2]"></div>
+<!-- Large Avatar View -->
+<div class="relative group">
+<div class="w-40 h-40 md:w-48 md:h-48 rounded-xl border-2 border-primary/50 overflow-hidden shadow-[0_0_20px_rgba(13,185,242,0.3)] bg-slate-800">
+<img alt="Helmeted Cyber Pilot" class="w-full h-full object-cover" data-alt="Futuristic helmeted pilot with neon blue visors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0u4JKBvsMdxyiMb64fGl-SwUmkHaji5TK1d3u2AkYTF505V4WyIqJNv_eccOtyLwxpu5wvZKHEpfu9svxodUy2OT5izUQeCbMNWDXxp6DiY0UXm3iKdLit6JfJcVr0jLV1Lj5O2pSiwcn3l-TUNk9g8V-NDEnzvOJLPtxJlMLsBpCmDndc0hpYblMw3HJrz7kKu5AMpGawGgLNHps8d_1zJDDjdyhq8QTvUmvzbYqacdZy3JxQY_YqC-ZBU6pNMgcmWlsi1QK0w"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-primary text-background-dark px-3 py-1 font-bold italic text-sm rounded">
+                    ELITE
+                </div>
+</div>
+<!-- User Stats -->
+<div class="flex-1 w-full space-y-6">
+<div class="flex flex-col">
+<h1 class="text-3xl font-bold tracking-tighter uppercase italic text-primary">Pilot_01</h1>
+<p class="text-primary/60 font-medium text-sm tracking-widest">RANK: MASTER HACKER</p>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<div class="bg-primary/5 border border-primary/10 p-3 rounded">
+<p class="text-[10px] text-primary/70 uppercase">Win Rate</p>
+<p class="text-xl font-bold">65%</p>
+</div>
+<div class="bg-primary/5 border border-primary/10 p-3 rounded">
+<p class="text-[10px] text-primary/70 uppercase">High Score</p>
+<p class="text-xl font-bold">50K</p>
+</div>
+<div class="bg-primary/5 border border-primary/10 p-3 rounded">
+<p class="text-[10px] text-primary/70 uppercase">VIP Level</p>
+<p class="text-xl font-bold">LV.3</p>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-end">
+<p class="text-xs font-bold text-primary tracking-widest uppercase">Progress to Level 4</p>
+<p class="text-xs font-medium">750 / 1000 XP</p>
+</div>
+<div class="h-3 w-full bg-slate-800 rounded-full border border-primary/20 overflow-hidden p-[2px]">
+<div class="h-full bg-primary rounded-full shadow-[0_0_10px_#0db9f2]" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Section: Preset Avatars Grid -->
+<section class="space-y-4">
+<div class="flex items-center gap-3">
+<h3 class="text-lg font-bold italic uppercase tracking-wider text-primary">Preset Avatars</h3>
+<div class="h-[1px] flex-1 bg-primary/20"></div>
+<span class="text-[10px] text-primary/60">COLLECTION: 12/48</span>
+</div>
+<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-4 gap-4">
+<!-- Row 1 -->
+<div class="aspect-square cyber-panel p-1 rounded-lg border-2 border-primary ring-4 ring-primary/20 cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover rounded" data-alt="Helmeted pilot headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpLgZgUwiBfoFyIudIGM7i0cuVnVI-sMCJ_nixRNCMtTlZktCSU1jI-nhHLhCrQyWxcduWbWJ09uHSGV1UINKv7Kr5wLHGZQ3734LgOSZuLUbhMcp1p8qqBpcGcVtpBaI9U_YX1JX7A7pC7pPEolcxzqnAp711rTlZdPWMPiJvnLIxSTmbo3zhW70RwLzFeE-x_H-t_wXWJiQoEPxJEF0pUH3npQBTPHzb1lJKCQXHd3gB3EuyQ52M11-bcYE66TyMgWNY4LB3Ng"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Cyberpunk mecha girl headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj6DnAes2WRIRnZObRUN5RolRMvj12f-uOwfYbTUZnaF55uo9WMw5G1EqQIyWwroXXAB75TMgU05HY6h0i9jodLW3svq4-0iFOwmwMsj_B4idG9LRdv4dTFdLmE4St5_a5RgoGbAcf3diMU-bx_vTZxcwcFFEyqydqz7cz92JbR5rj5VZNEsysoo03CR7qvb4CQgchSZVSALCusJg2UzAjzvcQeDVr3ber5iSD509fDNCUXsgMQJ7nlSgyXOftVKFdundry7nJEg"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Cyborg cat illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4UX0Bd70TLkWfpKZl9_AQOV6e0E2LgWDuc2bKi20X4j_6MNO06mAPsj9KYjWyXP-xqKi4Mw-O1JPFYg64JCRczWl7Qlw_N_ukrLC0IvZH2DPpTKNaTj2fMw5bRl0RDQE98h20OZiLJGAYTzYVZDHKTayW7Y7ZDoheGNnTZFKLDwf6X0uhFNAGnPvbiliD9CfZAXBIFf45XGZ3H81Dx36x3CtzRjshbX-G_eWvxotX-fyf5oNhCKnufY9ZuO8U4g3xs-3bzdzwIA"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Neon hacker female profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqKj45EY_siSHWDHwG-EllsA27voZ_JC1fvyfqLIUQipf0JCg3UxGpO5XJpzLojDr5JBQS5fU0dW7JLLwEs7xkf2-sK0Q4Qea8FoEBypdPmIhBkFtzGzLT_QU0cc9lbP3gQRdz0-JX5MOrNFOXJ7nbN3awOyTiZc75uwbwcfEfXakwWYepVJZuWRgyOEgEu9KWj1KWKnmNFe8Y5xRBIF9S7cwmMQ6fxVlJ36WMI_bfBG0tAPI2OnHdjkGUCDB9Ts_RWoEdIzLt2A"/>
+</div>
+<!-- Row 2 -->
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Cyberpunk male with visors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvQWVPZLMybqq5mY1EsV3IzOM-oamTwd4rKNK3wCIIwkck7x8fmb_dK-MZwmeS7WeHCqV82yiRceyCYUVimEVM-zepnb3ZerztMbbWyolUeuV7tbuHu92aMWsIlBPwVCp1vntPLgJEf1jhcYkoxkZ75zLuk8HhQ8MOIuPgYUhvUWu1mnQt4JPZ8w8LB5llkq6SIOWNbSKvyTJak6Yfy9c5X4b3xQWIyjmXm4U6a1EdlcjuRm-PKdqVNG3qYoldYxEowrAoOmsBhg"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Neon ninja with mask" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA68Zwz2Q_raztKU6_f4YXECAjHBu3No3yPn1oFj2UmWZbU7VsQA0t0HBJLlOeqhPrkt2tWy9hJUGi78l6_AcfBnSCp-yAeCbWmG7XBSnBiipeRqrNW6Eh-wewswp8H1lCa2WTWLeUl7OjqJjlIGvVlW25XetpeElWeCiffsorX247Kd-GhUN5TuejqTwEsRemHTpyb24k7LNOk_HEAAstv9Z9FLMhZ6bBm8cWNpxGA-ziSSNSonpzCRtjScHyN4J6mwueZdmNC8Q"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="VR hacker with data streams" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCsdUQ0p11uv-S4VnNF-LWb63U3mwVW05N0yntM4U098tZRomCdxYelMmRrpqO2pN2lBsmdhZoOsz8PBJ7zCWO6yxCzuKKhv0dupiFa0s_CjZbHm6Smw1smRwpE69vA33ydbPoZ4l9UsI3gIuB-l6CXC9RUa-xqGvTHqaKWotTe5Jj0gk_CU7ttYKfl6e5T9tx6i-OTeqLlkuVivHvpkjeh6ung04VLs8drDuiFvOBvcT6gynjGKbGjoVALWXecllv3fsy7KkFnw"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Android female headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV6q_-seN9gFfyJp1wnk9FjWJTQT8m8axf8iFJm8YVSazoLkqpoXAr0wcWDxl1jKCdmu2_bCN9WeqMPQD6TGNKJEdhy2kHRVjdqPeZrk2Z38VQ0Q688s-eg_C84o688_DuTQRLaRRI-OVc02QScjJQpAApOtKYYod2rQkrmbEASNytJ3oMdMPNcDqGuHfCynKn-YQj-AsNBx9iFJWCB4mB-UQCkbJNA_1o3NMrKjfNjGE0DluEiqCgAo6xN2at8V3QkAoSPuUAgw"/>
+</div>
+<!-- Row 3 -->
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<img class="w-full h-full object-cover rounded" data-alt="Street cyber-punk guy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5WCYd3ZpRmrgKKxjykvCGcy5ai9YZf3-NpBrgwxB6wbIcoc5Ab31kXGPmRh9HfdmroDOaxzeOw0sIW04PC_sGfye8u5Y3Kdnl_tb9a0aYl1hQBNHwBjHope29palEuqnunK5Z8UT8EINmPoH5-WjkPiozoeVBeHRofoP6v_lJDOSmcdmJBbNjEuoXuTM674ixF_OGjdk7PqsJaH3s2r6ViR-tJvhpER9vkt5nT4ESKc-htRkbWnsx-gxc_VC6rDV7yp8eod7oKw"/>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<div class="w-full h-full bg-slate-800 flex items-center justify-center opacity-30">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<div class="w-full h-full bg-slate-800 flex items-center justify-center opacity-30">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+</div>
+<div class="aspect-square cyber-panel p-1 rounded-lg border-primary/10 hover:border-primary/40 transition-all cursor-pointer overflow-hidden grayscale hover:grayscale-0">
+<div class="w-full h-full bg-slate-800 flex items-center justify-center opacity-30">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Action -->
+<div class="pt-8 pb-20">
+<button class="w-full py-4 bg-primary text-background-dark font-black italic text-xl uppercase tracking-[0.2em] rounded border-b-4 border-primary/40 shadow-[0_5px_20px_rgba(13,185,242,0.4)] glitch-btn hover:brightness-110 active:translate-y-1 active:border-b-0 transition-all">
+                Save Profile
+            </button>
+<p class="text-center mt-4 text-[10px] text-primary/40 tracking-[0.4em] uppercase">Security protocol enabled // Connection stable</p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 border-t border-primary/20 bg-background-dark/95 backdrop-blur-md px-4 pb-6 pt-2 flex justify-around items-center z-50">
+<a class="flex flex-col items-center gap-1 text-primary/60 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">sports_esports</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Game</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary/60 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Shop</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary/60 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Social</p>
+</a>
+</nav>
+</body></html>

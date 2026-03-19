@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#101e22",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .cyberspace-bg {
+            background: radial-gradient(circle at center, #162c33 0%, #101e22 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .data-lines {
+            background-image: linear-gradient(0deg, transparent 24%, rgba(13, 185, 242, 0.05) 25%, rgba(13, 185, 242, 0.05) 26%, transparent 27%, transparent 74%, rgba(13, 185, 242, 0.05) 75%, rgba(13, 185, 242, 0.05) 76%, transparent 77%, transparent);
+            background-size: 50px 50px;
+        }
+        .glass-panel {
+            background: rgba(16, 30, 34, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(13, 185, 242, 0.2);
+        }
+        .card-glow-cyan {
+            box-shadow: 0 0 15px rgba(13, 185, 242, 0.4);
+            border: 1px solid rgba(13, 185, 242, 0.6);
+        }
+        .card-glow-red {
+            box-shadow: 0 0 15px rgba(242, 13, 107, 0.4);
+            border: 1px solid rgba(242, 13, 107, 0.6);
+        }
+        .neon-text-cyan {
+            text-shadow: 0 0 8px rgba(13, 185, 242, 0.8);
+        }
+        .neon-text-red {
+            text-shadow: 0 0 8px rgba(242, 13, 107, 0.8);
+        }
+        .isometric-table {
+            transform: perspective(1000px) rotateX(20deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased overflow-hidden">
+<div class="relative flex h-screen w-full flex-col cyberspace-bg group/design-root">
+<!-- Top Bar / Header -->
+<div class="flex items-center bg-background-dark/80 backdrop-blur-md p-4 pb-2 justify-between z-50 border-b border-primary/20">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<div class="flex flex-col items-center">
+<h2 class="text-primary text-sm font-bold leading-tight tracking-wider uppercase">Dou Dizhu • Cyber Stakes</h2>
+<div class="flex gap-1 mt-1">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="text-[10px] text-primary/60 uppercase font-medium">Room 808-X</span>
+</div>
+</div>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center text-primary cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- Main Game Area -->
+<div class="flex-1 relative data-lines flex flex-col items-center justify-center overflow-hidden">
+<!-- Kitty Cards (Top Center) -->
+<div class="absolute top-4 flex gap-2 z-40">
+<div class="w-10 h-14 rounded-sm border border-primary/40 bg-primary/10 flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle,rgba(215,13,242,1)_0%,transparent_70%)]"></div>
+<span class="material-symbols-outlined text-primary/40 text-sm">hub</span>
+</div>
+<div class="w-10 h-14 rounded-sm border border-primary/40 bg-primary/10 flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle,rgba(215,13,242,1)_0%,transparent_70%)]"></div>
+<span class="material-symbols-outlined text-primary/40 text-sm">hub</span>
+</div>
+<div class="w-10 h-14 rounded-sm border border-primary/40 bg-primary/10 flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle,rgba(215,13,242,1)_0%,transparent_70%)]"></div>
+<span class="material-symbols-outlined text-primary/40 text-sm">hub</span>
+</div>
+</div>
+<!-- Table Surface (Isometric) -->
+<div class="absolute w-[120%] h-[60%] top-[20%] isometric-table bg-primary/5 rounded-[100%] border border-primary/20 shadow-[0_0_100px_rgba(13,185,242,0.1)] flex items-center justify-center">
+<!-- Discard Pile -->
+<div class="flex gap-4 items-center justify-center -rotate-3 mb-10">
+<!-- Ace of Spades (Cyan) -->
+<div class="w-16 h-24 glass-panel card-glow-cyan rounded-lg flex flex-col p-2 relative">
+<span class="text-primary font-bold text-xl neon-text-cyan">A</span>
+<span class="material-symbols-outlined text-primary text-sm">layers</span>
+<div class="flex-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl opacity-80">change_history</span>
+</div>
+</div>
+<!-- King of Diamonds (Red) -->
+<div class="w-16 h-24 glass-panel card-glow-red rounded-lg flex flex-col p-2 relative rotate-6 -translate-y-2">
+<span class="text-[#f20d6b] font-bold text-xl neon-text-red">K</span>
+<span class="material-symbols-outlined text-[#f20d6b] text-sm">diamond</span>
+<div class="flex-1 flex items-center justify-center overflow-hidden rounded-md mt-1">
+<img class="w-full h-full object-cover opacity-60" data-alt="Mecha commander stylized character portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtPFbRLIcqld409bDQRanGIL0qD1tr8fbv7936HE-idrCdhvAgUQvR5oxfEnXg6PPm9FkPzC1Ni6OomjRWPsZAC0cVvpzLblRdMGmOHfMbFBdF24eBBq5l-O9VWrxbDN1n4Kj_2HSRsvSjhSv3RQptZ81t-QhgTwT6RTakdnYLJ2tpP9U6lMv-1R2fI5KGxnrqQDgEu9w2fHsO3cQvsrvVKbb7cXFEkxNUvU48J2JQur71pvY12wgiGFlptO1v97sgIcMsr1RgOw"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Opponent Top-Left -->
+<div class="absolute left-6 top-12 flex flex-col items-center gap-2">
+<div class="relative">
+<div class="size-16 rounded-full border-2 border-slate-500 overflow-hidden bg-slate-800">
+<img class="w-full h-full object-cover" data-alt="Cyberpunk opponent female avatar profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAkXJXYHeoJT9KC8u-icUYtJKYJlrjAUcdM6jbvl4FaYb9jUpqcSDJry_j7QI52qeFjd6q5TeEGt8aqpXvDn3eCNhmhWEMPDM7gyUu4c6QcHwM-wTzcBlw9oxSumX69m5PgmGMt8DW9WSlE3UlU3SUUqHoWmYulQbUYMi5R6g0p5_XOjhkEkLEG10I2K7ELhXIXN-o5u6lMCcPt5ZEt5KyRrL4kuFzCdPYZUaL5ngtJeBFx6vgPwrppFUasXmZJ9ju5vNhnKpgzQ"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-slate-900 border border-slate-700 rounded-full px-2 py-0.5">
+<span class="text-[10px] text-slate-400 font-bold">17</span>
+</div>
+</div>
+<div class="bg-background-dark/60 backdrop-blur-sm border border-slate-800 rounded px-2 py-0.5">
+<span class="text-[10px] text-slate-300 font-medium tracking-tighter">450k</span>
+</div>
+</div>
+<!-- Opponent Top-Right -->
+<div class="absolute right-6 top-12 flex flex-col items-center gap-2">
+<div class="relative">
+<div class="size-16 rounded-full border-2 border-slate-500 overflow-hidden bg-slate-800">
+<img class="w-full h-full object-cover" data-alt="Cyberpunk opponent male robot avatar profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDowPIpE6BebsmwyoJEAab5QvVYqtIdXLhy6ujnryO3ZgaBDzpbBbOtkKHWOs-fo3YSso4QkXxHodYcST_pTETpAJJgjbZNCSPgC4zAkc8SyCrRfXDzo6PTutEQWqL1mEO0mW07vB8Eki0feSmmsv9LxQIUznOC_Zb5oLimANJ4UjQC7AXP-YD79VZKWO4UO5v4b22yH_uJLjWzd9L3KHy0US4uePsQro1J8HdGU_A9whtvu4pWs_WwGv34CA-G8lwSn7AI0aG4hA"/>
+</div>
+<div class="absolute -bottom-1 -left-1 bg-slate-900 border border-slate-700 rounded-full px-2 py-0.5">
+<span class="text-[10px] text-slate-400 font-bold">12</span>
+</div>
+</div>
+<div class="bg-background-dark/60 backdrop-blur-sm border border-slate-800 rounded px-2 py-0.5">
+<span class="text-[10px] text-slate-300 font-medium tracking-tighter">820k</span>
+</div>
+</div>
+<!-- Timer (Near Bottom Player) -->
+<div class="absolute bottom-[280px] flex items-center justify-center">
+<div class="relative size-12 flex items-center justify-center">
+<svg class="absolute inset-0 size-full -rotate-90">
+<circle class="text-primary/10" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-width="3"></circle>
+<circle class="text-primary" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-dasharray="125" stroke-dashoffset="30" stroke-width="3"></circle>
+</svg>
+<span class="text-primary font-bold text-lg neon-text-cyan">15</span>
+</div>
+</div>
+<!-- My Interaction Area (Bottom) -->
+<div class="absolute bottom-0 w-full flex flex-col items-center">
+<!-- Action Buttons -->
+<div class="flex gap-3 mb-6 px-4">
+<button class="px-6 py-2 glass-panel border-slate-600 text-slate-400 rounded-lg text-sm font-bold tracking-widest uppercase hover:bg-slate-800 transition-colors">
+                        Pass
+                    </button>
+<button class="px-8 py-2 bg-primary/20 border border-primary text-primary rounded-lg text-sm font-bold tracking-widest uppercase shadow-[0_0_15px_rgba(13,185,242,0.3)] hover:bg-primary/30 transition-all">
+                        Play Cards
+                    </button>
+<button class="px-6 py-2 glass-panel border-slate-600 text-slate-400 rounded-lg text-sm font-bold tracking-widest uppercase hover:bg-slate-800 transition-colors">
+                        Hint
+                    </button>
+</div>
+<!-- My Hand (Fanned Cards) -->
+<div class="relative w-full h-48 flex items-end justify-center px-4 overflow-visible mb-12">
+<!-- Card Fan Loop simulation -->
+<div class="absolute flex -space-x-8 translate-y-4">
+<!-- Spades 3 -->
+<div class="w-20 h-32 glass-panel card-glow-cyan rounded-xl -rotate-[15deg] -translate-y-4 flex flex-col p-2">
+<span class="text-primary font-bold text-lg neon-text-cyan leading-none">3</span>
+<span class="material-symbols-outlined text-primary text-xs">change_history</span>
+</div>
+<!-- Clubs 7 -->
+<div class="w-20 h-32 glass-panel card-glow-cyan rounded-xl -rotate-[8deg] -translate-y-8 flex flex-col p-2">
+<span class="text-primary font-bold text-lg neon-text-cyan leading-none">7</span>
+<span class="material-symbols-outlined text-primary text-xs">cloud</span>
+</div>
+<!-- Hearts J (Selected) -->
+<div class="w-20 h-32 glass-panel card-glow-red rounded-xl -translate-y-12 border-primary border-2 z-10 flex flex-col p-2 shadow-[0_-10px_20px_rgba(13,185,242,0.4)]">
+<span class="text-[#f20d6b] font-bold text-lg neon-text-red leading-none">J</span>
+<span class="material-symbols-outlined text-[#f20d6b] text-xs">favorite</span>
+<div class="flex-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#f20d6b] text-4xl opacity-30">face</span>
+</div>
+</div>
+<!-- Hearts Q (Selected) -->
+<div class="w-20 h-32 glass-panel card-glow-red rounded-xl translate-x-2 -translate-y-12 border-primary border-2 z-10 flex flex-col p-2 shadow-[0_-10px_20px_rgba(13,185,242,0.4)]">
+<span class="text-[#f20d6b] font-bold text-lg neon-text-red leading-none">Q</span>
+<span class="material-symbols-outlined text-[#f20d6b] text-xs">favorite</span>
+<div class="flex-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#f20d6b] text-4xl opacity-30">face_2</span>
+</div>
+</div>
+<!-- Diamonds 10 -->
+<div class="w-20 h-32 glass-panel card-glow-red rounded-xl rotate-[8deg] -translate-y-8 flex flex-col p-2">
+<span class="text-[#f20d6b] font-bold text-lg neon-text-red leading-none">10</span>
+<span class="material-symbols-outlined text-[#f20d6b] text-xs">diamond</span>
+</div>
+<!-- Clubs A -->
+<div class="w-20 h-32 glass-panel card-glow-cyan rounded-xl rotate-[15deg] -translate-y-4 flex flex-col p-2">
+<span class="text-primary font-bold text-lg neon-text-cyan leading-none">A</span>
+<span class="material-symbols-outlined text-primary text-xs">cloud</span>
+</div>
+</div>
+</div>
+<!-- Bottom User Info -->
+<div class="w-full bg-background-dark/90 border-t border-primary/30 p-4 flex items-center gap-4 z-50">
+<div class="relative">
+<div class="size-14 rounded-full border-2 border-primary overflow-hidden shadow-[0_0_15px_rgba(13,185,242,0.4)]">
+<img class="w-full h-full object-cover" data-alt="Helmeted pilot anime avatar profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlaM4AqhvmCpwWap1k8i1zU2MQj2HpaoPUEYb-jzMJbdldRm7dq_Yq-bS8sN9FYWQRysP7S8gsa6Wa2kqPrxlvFNq2Q8a9-M3NYogJaNM1fBLw75gbCD3-0RNwMQZ29uvSQFZJKkg8FDY_GXoeND25IqrZkIqvm7Qiz5CbePLdjDPMywLde70EUB6ksnakDKTDleekOXKtm1dT1LJt88WqAh4JlCY5fmr1-JGOvrAKl4efRO0DT5Ip4u7KY0Kw_p1uidG0GqUriw"/>
+</div>
+<div class="absolute -top-2 -right-2 bg-[#f20d6b] text-white text-[8px] font-black px-1.5 py-0.5 rounded-sm uppercase tracking-tighter">
+                            Landlord
+                        </div>
+</div>
+<div class="flex-1">
+<div class="text-[10px] text-primary/60 uppercase tracking-widest font-bold">Cyber Commander</div>
+<div class="text-xl text-primary font-bold tracking-tighter neon-text-cyan">1,200,000</div>
+</div>
+<div class="flex gap-2">
+<div class="size-10 glass-panel flex items-center justify-center rounded-lg text-primary/60">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div class="size-10 glass-panel flex items-center justify-center rounded-lg text-primary/60">
+<span class="material-symbols-outlined">emoji_emotions</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Menu -->
+<div class="flex gap-2 border-t border-primary/20 bg-background-dark px-4 pb-6 pt-2 z-50">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">dashboard</span>
+</div>
+<span class="text-[10px] uppercase font-bold tracking-tighter">Lobby</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary/40" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">history</span>
+</div>
+<span class="text-[10px] uppercase font-bold tracking-tighter">Records</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary/40" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">trophy</span>
+</div>
+<span class="text-[10px] uppercase font-bold tracking-tighter">Ranks</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary/40" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">backpack</span>
+</div>
+<span class="text-[10px] uppercase font-bold tracking-tighter">Vault</span>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neo-Pop Arcade Cyber Sprite Sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Orbitron:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'arcade-black': '#050505',
+                        'electric-pink': '#ff00ff',
+                        'bright-yellow': '#fff200',
+                        'acid-green': '#00ff66',
+                        'neo-blue': '#00d2ff',
+                        'pop-violet': '#9d00ff',
+                    },
+                    fontFamily: {
+                        'neon': ['Bungee', 'cursive'],
+                        'future': ['Orbitron', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'neon-pink': '0 0 15px rgba(255, 0, 255, 0.7), 0 0 30px rgba(255, 0, 255, 0.3)',
+                        'neon-yellow': '0 0 15px rgba(255, 242, 0, 0.7)',
+                        'neon-blue': '0 0 15px rgba(0, 210, 255, 0.7)',
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --card-iridescent: linear-gradient(135deg, rgba(40, 40, 55, 0.8) 0%, rgba(20, 20, 35, 0.95) 50%, rgba(60, 30, 80, 0.7) 100%);
+        }
+        .glass-card {
+            background: var(--card-iridescent);
+            backdrop-filter: blur(12px);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                45deg,
+                transparent 0%,
+                rgba(255, 0, 255, 0.05) 30%,
+                rgba(0, 210, 255, 0.05) 60%,
+                transparent 100%
+            );
+            pointer-events: none;
+        }
+        .glow-border-pink {
+            box-shadow: inset 0 0 20px rgba(255, 0, 255, 0.2), 0 0 10px rgba(255, 0, 255, 0.4);
+            border-color: #ff00ff;
+        }
+        .glow-border-yellow {
+            box-shadow: inset 0 0 20px rgba(255, 242, 0, 0.2), 0 0 10px rgba(255, 242, 0, 0.4);
+            border-color: #fff200;
+        }
+        .glow-border-blue {
+            box-shadow: inset 0 0 20px rgba(0, 210, 255, 0.2), 0 0 10px rgba(0, 210, 255, 0.4);
+            border-color: #00d2ff;
+        }
+        .bg-arcade-grid {
+            background-image: 
+                linear-gradient(rgba(255, 0, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 0, 255, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            background-color: #050505;
+        }
+        .fluid-pip {
+            filter: drop-shadow(0 0 8px currentColor);
+        }
+        .neon-text-stroke {
+            -webkit-text-stroke: 1px currentColor;
+            text-shadow: 0 0 10px currentColor;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-arcade-grid text-white font-future min-h-screen p-4 md:p-8">
+<main class="max-w-6xl mx-auto">
+<header class="mb-12 text-center">
+<h1 class="text-4xl md:text-6xl font-neon tracking-tighter text-electric-pink mb-2 drop-shadow-[0_0_15px_#ff00ff]">
+            CYBER-DATA SPRITE SHEET
+        </h1>
+<p class="text-neo-blue font-bold text-sm md:text-base uppercase tracking-[0.3em] bg-neo-blue/10 inline-block px-4 py-1 rounded">
+            PROJECT: NEON-DECK V2.0 // NEO-POP ARCADE EDITION
+        </p>
+</header>
+<section class="grid grid-cols-2 md:grid-cols-3 gap-10 justify-items-center">
+<article class="glass-card glow-border-pink rounded-2xl w-52 h-80 flex flex-col items-center justify-center p-4">
+<div class="absolute top-3 left-3 text-electric-pink font-neon text-2xl">A</div>
+<div class="absolute top-10 left-3 text-electric-pink text-sm">♠</div>
+<div class="w-28 h-28 flex items-center justify-center">
+<svg class="w-24 h-24 fluid-pip text-electric-pink fill-current" viewBox="0 0 24 24">
+<path d="M12 2C10.5 5.5 5 10 5 14C5 17 8 19 10.5 19C11 19 11.5 18.9 12 18.7C12.5 18.9 13 19 13.5 19C16 19 19 17 19 14C19 10 13.5 5.5 12 2Z"></path>
+<path d="M12 18C12 18 10 22 8 22H16C14 22 12 18 12 18Z"></path>
+</svg>
+</div>
+<div class="absolute bottom-3 right-3 text-electric-pink font-neon text-2xl rotate-180">A</div>
+<div class="absolute bottom-10 right-3 text-electric-pink text-sm rotate-180">♠</div>
+</article>
+<article class="glass-card glow-border-yellow rounded-2xl w-52 h-80 flex flex-col items-center justify-center p-4">
+<div class="absolute top-3 left-3 text-bright-yellow font-neon text-2xl">10</div>
+<div class="absolute top-10 left-3 text-bright-yellow text-sm">♥</div>
+<div class="grid grid-cols-2 gap-3 w-full h-full p-8 pt-12">
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="col-span-2 flex justify-center"><svg class="w-8 h-8 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+<div class="flex justify-center"><svg class="w-6 h-6 fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg></div>
+</div>
+<div class="absolute bottom-3 right-3 text-bright-yellow font-neon text-2xl rotate-180">10</div>
+<div class="absolute bottom-10 right-3 text-bright-yellow text-sm rotate-180">♥</div>
+</article>
+<article class="glass-card glow-border-pink rounded-2xl w-52 h-80 relative">
+<div class="absolute top-3 left-3 text-electric-pink font-neon text-2xl z-20">J</div>
+<div class="absolute top-10 left-3 text-electric-pink text-sm z-20">♣</div>
+<div class="w-full h-full p-2">
+<div class="w-full h-full bg-slate-900/60 rounded-xl overflow-hidden border-2 border-electric-pink/40 flex items-center justify-center relative">
+<img alt="Cyber-Knight" class="object-cover w-full h-full opacity-100 scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZRRYTze_PtuLaBxcWta1mFn-qqkoxj2DCQoZ4g5pD2-qHQAJdgvfUkk6VtqlMN95uaZu0oNziWD6GWkh6bnRpnXa3Ivq77CydHVC5dORlfGF7qGn_V9hdYBL917f7VD0_7isQDArLmFb93t5Jlmmw8SCm1vf6-gZjTdf7c2P0UCFEnSvwXzJxnnYrSU697Y5zWikbUZMvfJn9TfFlySAODoKaHYhiIO2OQLPM--dtTXWbPBp1rk8qj-IARiem1JuojusxNp6_tQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-electric-pink/50 via-transparent to-neo-blue/20 mix-blend-overlay"></div>
+<div class="absolute bottom-4 left-0 w-full text-center">
+<svg class="w-10 h-10 mx-auto fluid-pip text-electric-pink fill-current" viewBox="0 0 24 24">
+<path d="M12 2a4 4 0 0 1 4 4 4 4 0 0 1-2 3.46V10a4 4 0 0 1 4 4 4 4 0 0 1-2 3.46V22h-8v-4.54a4 4 0 0 1-2-3.46 4 4 0 0 1 4-4v-.54a4 4 0 0 1-2-3.46 4 4 0 0 1 4-4z"></path>
+</svg>
+</div>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 text-electric-pink font-neon text-2xl rotate-180 z-20">J</div>
+</article>
+<article class="glass-card glow-border-yellow rounded-2xl w-52 h-80 relative">
+<div class="absolute top-3 left-3 text-bright-yellow font-neon text-2xl z-20">K</div>
+<div class="absolute top-10 left-3 text-bright-yellow text-sm z-20">♦</div>
+<div class="w-full h-full p-2">
+<div class="w-full h-full bg-slate-900/60 rounded-xl overflow-hidden border-2 border-bright-yellow/40 flex items-center justify-center relative">
+<img alt="Mecha Commander" class="object-cover w-full h-full opacity-100 contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRzjIj23DAJpCzdFpr33_PfbXEkDcRhT81H8FDR7sUt1xk3DdkZuzlu9JigOt6iemES07eeGBosPxAU-fvDl1Lyy_jZP3t4dWXzzLSaSE0wL8joj_MjrSKm4gzXqdk1MxX1QWF3wM4aq4yOT_n3XKEDjMpAaw4SqT1StR-95DF3WXG94gExoiwG73bYKpl-dFtEVoMyMHLasfciAXIdal7qCTjhoA7gRwxlWVY4as9HdnbE-emG7XaeNGIgeQrTGMkDL9dviMkDw"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-bright-yellow/40 via-transparent to-acid-green/30 mix-blend-hard-light"></div>
+<div class="absolute bottom-4 left-0 w-full text-center">
+<svg class="w-10 h-10 mx-auto fluid-pip text-bright-yellow fill-current" viewBox="0 0 24 24">
+<path d="M12 2L21 12L12 22L3 12L12 2Z"></path>
+</svg>
+</div>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 text-bright-yellow font-neon text-2xl rotate-180 z-20">K</div>
+</article>
+<article class="glass-card glow-border-blue rounded-2xl w-52 h-80 relative">
+<div class="absolute top-3 left-3 text-neo-blue font-neon text-sm z-20 tracking-widest uppercase [writing-mode:vertical-lr]">Joker</div>
+<div class="w-full h-full p-2">
+<div class="w-full h-full bg-slate-900/60 rounded-xl overflow-hidden border-2 border-neo-blue/40 flex items-center justify-center relative">
+<img alt="Big Joker" class="object-cover w-full h-full opacity-100 saturate-150" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDctdkklh48JP057Dmj5I4gE6343s57HslnOmEnKXSZW0oLlItiTigOQpGYJRosrz7CTiXZoK1TTnj5dxBuScYn8OU8GvvOp0I3vg_BpaehiHjhzudfk3ibFhpV2hqUOcjrXrbUkr1FGZrPp9JpAILHZAG2WzEbsh5Ns0fuKezJBUJ9nHHrpCNPzdqj_UxH_SgWJeY8SsJeY7g0gxEoNEmjWlfefvIdkpOvHupSGGfz7OyJsYcKS5eXPG6Dqp_Zj62reF365TOQBQ"/>
+<div class="absolute inset-0 bg-gradient-to-b from-neo-blue/30 via-transparent to-pop-violet/50 mix-blend-color-dodge"></div>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 text-neo-blue font-neon text-sm z-20 tracking-widest uppercase rotate-180 [writing-mode:vertical-lr]">Joker</div>
+</article>
+<article class="glass-card glow-border-blue rounded-2xl w-52 h-80 flex items-center justify-center relative">
+<div class="absolute inset-3 border-2 border-neo-blue/20 rounded-xl">
+<div class="absolute inset-0 flex items-center justify-center opacity-60">
+<svg class="w-40 h-40 text-electric-pink stroke-current fill-none stroke-[1]" viewBox="0 0 100 100">
+<path d="M10 10 L90 90 M90 10 L10 90" stroke-dasharray="4 2"></path>
+<circle cx="50" cy="50" r="40" stroke-width="0.5"></circle>
+<rect height="60" stroke-width="0.5" width="60" x="20" y="20"></rect>
+<circle cx="50" cy="50" fill="currentColor" fill-opacity="0.1" r="10"></circle>
+</svg>
+</div>
+</div>
+<div class="z-10 bg-black/80 p-5 rounded-full border-2 border-bright-yellow shadow-[0_0_25px_rgba(255,242,0,0.6)]">
+<svg class="w-14 h-14 text-bright-yellow fill-current" viewBox="0 0 24 24">
+<path d="M12,2L4.5,20.29L5.21,21L12,18L18.79,21L19.5,20.29L12,2Z"></path>
+<circle class="opacity-40" cx="12" cy="11" r="3"></circle>
+</svg>
+</div>
+<div class="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-electric-pink shadow-neon-pink rounded-tl-2xl"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-electric-pink shadow-neon-pink rounded-tr-2xl"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-neo-blue shadow-neon-blue rounded-bl-2xl"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-neo-blue shadow-neon-blue rounded-br-2xl"></div>
+</article>
+</section>
+<footer class="mt-16 pt-8 border-t-2 border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs text-slate-400 font-bold tracking-[0.2em] uppercase">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-acid-green animate-pulse"></span>
+            ASSET CLASS: PLAYING CARDS / VECTOR SPRITE
+        </div>
+<div class="flex gap-6">
+<span class="text-neo-blue border-b border-neo-blue">CYAN.EFX: ENABLED</span>
+<span class="text-electric-pink border-b border-electric-pink">PINK.EFX: ACTIVE</span>
+<span class="text-bright-yellow border-b border-bright-yellow">GOLD.EFX: OVERLOAD</span>
+</div>
+<div class="opacity-50">© 2124 CYBER-ARTS INTER-TERRITORY</div>
+</footer>
+</main>
+
+</body></html>

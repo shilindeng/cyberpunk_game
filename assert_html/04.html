@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "secondary": "#ff00ff",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#080c0e",
+                        "surface": "#162226",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(22, 34, 38, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(13, 185, 242, 0.2);
+        }
+        .neon-glow-cyan {
+            box-shadow: 0 0 15px rgba(13, 185, 242, 0.4);
+        }
+        .neon-glow-magenta {
+            box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+        }
+        .cyber-grid {
+            background-image: linear-gradient(rgba(13, 185, 242, 0.05) 1px, transparent 1px), 
+                              linear-gradient(90px, rgba(13, 185, 242, 0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-slate-100 antialiased overflow-hidden h-screen flex flex-col">
+<div class="fixed inset-0 cyber-grid pointer-events-none"></div>
+<header class="relative z-10 px-4 pt-6 pb-4 bg-background-dark/80 backdrop-blur-md border-b border-primary/20">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-14 rounded-full p-0.5 bg-gradient-to-tr from-primary to-secondary neon-glow-cyan overflow-hidden">
+<img alt="Helmeted anime pilot avatar" class="size-full object-cover rounded-full border-2 border-background-dark" data-alt="Futuristic anime pilot with glowing visor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADDW7zS4wXMfvYPLEKDjcjjeNC7UBnYLz0YAhozbKyziGYoKK_xn5FvkxJrVUqJnB_nUyGdAPKZYeQrmeuOv_CYZKHRvtSV8ChSnxL07s7B3daADIhB9JEIQLbt0Rsuqe6m6DWhh7PvFW9BwPFy7qiIGGsB-wO9B-3hTjwlk52-GXWWUrbkzbv_EROE2exbpFFG8UZkblRffVFgRbs3orIj9-El2fUiMXligzQc3Hd3R_vKcMHvQbpymc3CBi8d3W5OAOg4p6k-g"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-secondary text-[10px] font-bold px-1.5 py-0.5 rounded-full text-white uppercase tracking-tighter shadow-lg">
+                        Online
+                    </div>
+</div>
+<div>
+<h2 class="text-primary font-bold text-lg leading-none">NetRunner_7</h2>
+<p class="text-primary/70 text-xs font-medium mt-1">LV.10 Cyber-Squire</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<div class="flex items-center gap-2 bg-primary/10 border border-primary/30 px-3 py-1.5 rounded-lg">
+<span class="material-symbols-outlined text-primary text-sm leading-none">monetization_on</span>
+<span class="text-primary font-bold text-sm">1,200,000</span>
+</div>
+</div>
+</div>
+</header>
+<main class="relative z-10 flex-1 flex flex-col justify-center gap-6 px-4 py-8 overflow-y-auto">
+<button class="group relative w-full aspect-[16/10] rounded-xl overflow-hidden border-2 border-secondary/50 neon-glow-magenta transition-transform active:scale-95">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Three futuristic anime characters facing off dramatic lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKvTnJ5OAonNXJ4FBwbZJSx91nPabjpkROm5XgPsgmUYInDa2qxFJue_W8mROOgbsGOplRmMJN6lJgjwWYDYJ67z1YA-nSOQypMUP8GDQyaE6zLViG1EqFx7RePJU3cRAS3Cwst9_pYAzGpmNhUxfFNAbj7nWGI5SW8-4YfcOsczXosE_u7afP74EossYJPXcLQrGo9CgHLFyhH2m9r8cZw05_qPmSCIZl3h_lElOeUGs0orNHrxZHpmrJNsvLY_6zOmhJsM9Iog');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/20 to-transparent"></div>
+<div class="absolute inset-x-0 bottom-0 p-6 flex flex-col items-start">
+<div class="bg-secondary text-white text-[10px] font-black px-2 py-0.5 rounded mb-2 tracking-widest">HOT MODE</div>
+<h3 class="text-white text-3xl font-black italic tracking-tighter">TRIO LANDLORD</h3>
+<p class="text-secondary/80 text-sm font-bold tracking-widest mt-1">CORE 3-PLAYER PROTOCOL</p>
+<div class="mt-4 flex items-center gap-2 bg-secondary/20 backdrop-blur-sm border border-secondary/40 px-4 py-1.5 rounded-full">
+<span class="text-white text-xs font-bold">START SYSTEM</span>
+<span class="material-symbols-outlined text-white text-sm">bolt</span>
+</div>
+</div>
+<div class="absolute top-4 right-4 animate-pulse">
+<div class="size-3 rounded-full bg-secondary"></div>
+</div>
+</button>
+<button class="group relative w-full aspect-[16/6] rounded-xl overflow-hidden border-2 border-primary/20 bg-surface/40 backdrop-blur-md transition-all grayscale opacity-70 cursor-not-allowed">
+<div class="absolute inset-0 flex items-center justify-between px-8">
+<div class="flex flex-col items-start">
+<h3 class="text-primary/60 text-xl font-black tracking-tight">MORE GAMES</h3>
+<p class="text-primary/40 text-xs font-bold tracking-[0.2em]">ACCESS RESTRICTED</p>
+</div>
+<div class="flex items-center gap-2 text-primary/40">
+<span class="text-xs font-bold uppercase">Coming Soon</span>
+<span class="material-symbols-outlined">lock</span>
+</div>
+</div>
+<div class="absolute inset-0 border border-primary/10 rounded-xl pointer-events-none"></div>
+</button>
+<div class="mt-4 glass-panel rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">campaign</span>
+<p class="text-xs text-primary/80 font-medium truncate">Update: v4.2.0 "Neon Tides" now live. New ranking season starts 00:00 UTC.</p>
+</div>
+</div>
+</main>
+<nav class="relative z-10 bg-background-dark/95 backdrop-blur-xl border-t border-primary/20 pb-8 pt-2">
+<div class="flex justify-around items-center px-4">
+<a class="flex flex-col items-center gap-1 group py-2" href="#">
+<div class="size-10 flex items-center justify-center rounded-lg text-primary/60 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">shopping_cart</span>
+</div>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Shop</span>
+</a>
+<a class="flex flex-col items-center gap-1 group py-2" href="#">
+<div class="size-10 flex items-center justify-center rounded-lg text-primary/60 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">trophy</span>
+</div>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Rankings</span>
+</a>
+<a class="flex flex-col items-center gap-1 group py-2" href="#">
+<div class="size-12 flex items-center justify-center rounded-full bg-primary neon-glow-cyan -mt-8 border-4 border-background-dark">
+<span class="material-symbols-outlined text-white text-2xl fill-1">person</span>
+</div>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Profile</span>
+</a>
+<a class="flex flex-col items-center gap-1 group py-2" href="#">
+<div class="size-10 flex items-center justify-center rounded-lg text-primary/60 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</div>
+<span class="text-[10px] font-bold text-primary/60 uppercase tracking-widest">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>
